@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RADIO | こたけ正義感 FAN INFORMATION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="HOME">
+      <img src="images/header.png" alt="こたけ正義感 FAN INFORMATION">
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="global-nav">
+      <a href="index.html">HOME</a>
+      <a href="schedule.html">SCHEDULE</a>
+      <a href="radio.html" class="active">RADIO</a>
+      <a href="profile.html">PROFILE</a>
+      <a href="information.html">INFORMATION</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-title">
+      <p>RADIO</p>
+      <h1>ラジオ情報</h1>
+      <span>最新エピソード・配信サービス・公式リンク</span>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="section-en">LATEST EPISODES</p>
+        <h2>最新エピソード</h2>
+      </div>
+      <div id="radio-episodes" class="content-list">
+        <p class="loading-message">ラジオ情報を読み込んでいます...</p>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="section-heading">
+        <p class="section-en">LISTEN</p>
+        <h2>聴取・配信サービス</h2>
+      </div>
+      <div id="radio-platforms" class="platform-list">
+        <p class="loading-message">配信先を読み込んでいます...</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="section-en">OFFICIAL LINKS</p>
+        <h2>公式リンク</h2>
+      </div>
+      <div id="radio-official-links" class="platform-list">
+        <p class="loading-message">公式リンクを読み込んでいます...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-title">KOTAKE SEIGIKAN FAN INFORMATION</p>
+    <p>当サイトは非公式のファンサイトです。</p>
+    <p>ご本人・所属事務所等とは一切関係ありません。</p>
+    <small>© KOTAKE SEIGIKAN FAN INFORMATION</small>
+  </footer>
+</body>
+</html>

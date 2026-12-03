@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="こたけ正義感さんの非公式ファン情報サイト。出演情報、YouTube、ラジオなどの情報をまとめています。">
+  <title>HOME | こたけ正義感 FAN INFORMATION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="HOME">
+      <img src="images/header.png" alt="こたけ正義感 FAN INFORMATION">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle"
+      aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="global-nav" id="global-nav">
+      <a href="index.html" class="active">HOME</a>
+      <a href="schedule.html">SCHEDULE</a>
+      <a href="radio.html">RADIO</a>
+      <a href="profile.html">PROFILE</a>
+      <a href="information.html">INFORMATION</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- MAIN VISUAL -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">UNOFFICIAL FAN INFORMATION SITE</p>
+        <div class="hero-line"></div>
+        <h1>KOTAKE SEIGIKAN</h1>
+        <p class="hero-subtitle">こたけ正義感さんの非公式ファンサイト</p>
+        <a href="schedule.html" class="button button-gold">出演スケジュールを見る</a>
+        <div class="hero-decoration"></div>
+      </div>
+    </section>
+
+    <!-- TODAY -->
+    <section class="section" id="today-section">
+      <div class="section-heading">
+        <p class="section-en">TODAY</p>
+        <h2>今日の出演情報</h2>
+      </div>
+      <p class="date-label" id="today-date"></p>
+      <div class="event-list" id="today-list">
+        <p class="loading-message">情報を読み込んでいます...</p>
+      </div>
+    </section>
+
+    <!-- TOMORROW -->
+    <section class="section section-gray" id="tomorrow-section">
+      <div class="section-heading">
+        <p class="section-en">TOMORROW</p>
+        <h2>明日の出演情報</h2>
+      </div>
+      <p class="date-label" id="tomorrow-date"></p>
+      <div class="event-list" id="tomorrow-list">
+        <p class="loading-message">情報を読み込んでいます...</p>
+      </div>
+    </section>
+
+    <!-- YOUTUBE -->
+    <section class="section">
+      <div class="section-heading">
+        <p class="section-en">YOUTUBE</p>
+        <h2>YouTube更新情報</h2>
+      </div>
+
+      <div class="youtube-columns">
+        <div>
+          <div class="sub-heading">
+            <h3>LATEST VIDEO</h3>
+            <span>最新動画</span>
+          </div>
+          <div id="youtube-latest" class="content-list">
+            <p class="loading-message">読み込み中...</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="sub-heading">
+            <h3>GUEST APPEARANCE</h3>
+            <span>ゲスト出演</span>
+          </div>
+          <div id="youtube-guest" class="content-list">
+            <p class="loading-message">読み込み中...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section class="section section-gray">
+      <div class="section-heading">
+        <p class="section-en">SCHEDULE</p>
+        <h2>出演スケジュール</h2>
+      </div>
+      <p class="section-description">
+        テレビ・ラジオ・ライブなどの出演情報を掲載しています。
+      </p>
+      <div id="schedule-preview" class="event-list">
+        <p class="loading-message">読み込み中...</p>
+      </div>
+      <a href="schedule.html" class="text-link">すべての出演情報を見る →</a>
+    </section>
+
+    <!-- RADIO -->
+    <section class="section">
+      <div class="section-heading">
+        <p class="section-en">RADIO</p>
+        <h2>ラジオ情報</h2>
+      </div>
+      <p class="section-description">
+        最新エピソードや各配信サービスへのリンクをまとめています。
+      </p>
+      <div id="radio-preview" class="content-list">
+        <p class="loading-message">読み込み中...</p>
+      </div>
+      <a href="radio.html" class="text-link">ラジオ情報を見る →</a>
+    </section>
+
+    <!-- PROFILE / SNS -->
+    <section class="section section-gray">
+      <div class="section-heading">
+        <p class="section-en">PROFILE</p>
+        <h2>公式SNS</h2>
+      </div>
+      <p class="section-description">
+        こたけ正義感さんの公式アカウントはこちら。
+      </p>
+      <div class="sns-links">
+        <a href="https://x.com/kotake_seigikan" target="_blank" rel="noopener">X</a>
+        <a href="https://www.instagram.com/kotake.seigikan/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com/channel/UCExRL0UWHF0R1lo5EeD6ofQ" target="_blank" rel="noopener">YouTube</a>
+      </div>
+      <a href="profile.html" class="text-link">プロフィールを見る →</a>
+    </section>
+
+    <!-- INFORMATION -->
+    <section class="section">
+      <div class="section-heading">
+        <p class="section-en">INFORMATION</p>
+        <h2>お知らせ</h2>
+      </div>
+      <div id="information-preview" class="content-list">
+        <p class="loading-message">読み込み中...</p>
+      </div>
+      <a href="information.html" class="text-link">お知らせ一覧を見る →</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-title">KOTAKE SEIGIKAN FAN INFORMATION</p>
+    <p>当サイトは非公式のファンサイトです。</p>
+    <p>ご本人・所属事務所等とは一切関係ありません。</p>
+    <small>© KOTAKE SEIGIKAN FAN INFORMATION</small>
+  </footer>
+</body>
+</html>

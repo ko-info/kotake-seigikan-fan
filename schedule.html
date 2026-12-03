@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCHEDULE | こたけ正義感 FAN INFORMATION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="HOME">
+      <img src="images/header.png" alt="こたけ正義感 FAN INFORMATION">
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" id="global-nav">
+      <a href="index.html">HOME</a>
+      <a href="schedule.html" class="active">SCHEDULE</a>
+      <a href="radio.html">RADIO</a>
+      <a href="profile.html">PROFILE</a>
+      <a href="information.html">INFORMATION</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-title">
+      <p>SCHEDULE</p>
+      <h1>出演スケジュール</h1>
+      <span>出演情報を掲載しています。</span>
+    </section>
+
+    <section class="section">
+      <div class="filter-area">
+        <label for="schedule-category">カテゴリー</label>
+        <select id="schedule-category">
+          <option value="all">すべて</option>
+          <option value="テレビ">テレビ</option>
+          <option value="ラジオ">ラジオ</option>
+          <option value="ライブ">ライブ</option>
+          <option value="配信">配信</option>
+          <option value="その他">その他</option>
+        </select>
+      </div>
+
+      <div id="schedule-list" class="event-list">
+        <p class="loading-message">出演情報を読み込んでいます...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-title">KOTAKE SEIGIKAN FAN INFORMATION</p>
+    <p>当サイトは非公式のファンサイトです。</p>
+    <p>ご本人・所属事務所等とは一切関係ありません。</p>
+    <small>© KOTAKE SEIGIKAN FAN INFORMATION</small>
+  </footer>
+</body>
+</html>
