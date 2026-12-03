@@ -1,23 +1,31 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SCHEDULE | こたけ正義感 FAN INFORMATION</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
+
   <script src="script.js" defer></script>
+  <script src="calendar.js" defer></script>
 </head>
+
 <body>
   <header class="site-header">
     <a class="site-logo" href="index.html" aria-label="HOME">
       <img src="images/header.png" alt="こたけ正義感 FAN INFORMATION">
     </a>
+
     <button class="menu-toggle" id="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
+
     <nav class="global-nav" id="global-nav">
       <a href="index.html">HOME</a>
       <a href="schedule.html" class="active">SCHEDULE</a>
@@ -28,13 +36,15 @@
   </header>
 
   <main class="page-main">
+
     <section class="page-title">
       <p>SCHEDULE</p>
       <h1>出演スケジュール</h1>
       <span>出演情報を掲載しています。</span>
     </section>
 
-    <section class="section">
+    <section class="section schedule-calendar-section">
+
       <div class="filter-area">
         <label for="schedule-category">カテゴリー</label>
         <select id="schedule-category">
@@ -47,11 +57,112 @@
         </select>
       </div>
 
-      <div id="schedule-list" class="event-list">
-        <p class="loading-message">出演情報を読み込んでいます...</p>
+      <!-- カレンダー -->
+      <div class="schedule-calendar" id="schedule-calendar">
+
+        <div class="calendar-toolbar">
+          <button type="button" class="calendar-nav" id="calendar-prev" aria-label="前へ">
+            ‹
+          </button>
+
+          <h2 id="calendar-heading">読み込み中...</h2>
+
+          <button type="button" class="calendar-nav" id="calendar-next" aria-label="次へ">
+            ›
+          </button>
+        </div>
+
+        <div class="calendar-subtoolbar">
+          <button type="button" id="calendar-today" class="calendar-today">
+            今日
+          </button>
+
+          <div class="calendar-view-switch">
+            <button type="button" class="is-active" data-calendar-view="month">
+              月
+            </button>
+            <button type="button" data-calendar-view="week">
+              週
+            </button>
+          </div>
+        </div>
+
+        <div class="calendar-weekdays">
+          <div class="sunday">日</div>
+          <div>月</div>
+          <div>火</div>
+          <div>水</div>
+          <div>木</div>
+          <div>金</div>
+          <div class="saturday">土</div>
+        </div>
+
+        <div id="calendar-grid" class="calendar-grid">
+          <p class="loading-message">カレンダーを読み込んでいます...</p>
+        </div>
+
+        <div class="calendar-legend">
+          <span class="calendar-legend-dot"></span>
+          出演予定あり
+        </div>
       </div>
+
+      <!-- 選択した日の予定 -->
+      <section class="selected-date-section" id="selected-date-section">
+        <div class="selected-date-heading">
+          <p>SELECTED DATE</p>
+          <h2 id="selected-date-title">日付を選択してください</h2>
+        </div>
+
+        <div id="selected-date-events" class="event-list">
+          <p class="empty-message">カレンダーから日付を選択してください。</p>
+        </div>
+      </section>
+
+      <!-- 今後の出演情報一覧 -->
+      <section class="schedule-upcoming-section">
+        <div class="section-heading">
+          <p>UPCOMING</p>
+          <h2>今後の出演情報</h2>
+        </div>
+
+        <div id="schedule-list" class="event-list">
+          <p class="loading-message">出演情報を読み込んでいます...</p>
+        </div>
+      </section>
+
     </section>
   </main>
+
+  <!-- 日付選択時のポップアップ -->
+  <div
+    id="calendar-modal"
+    class="calendar-modal"
+    aria-hidden="true"
+  >
+    <div class="calendar-modal-backdrop" data-calendar-close></div>
+
+    <div
+      class="calendar-modal-content"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="calendar-modal-title"
+    >
+      <button
+        type="button"
+        class="calendar-modal-close"
+        id="calendar-modal-close"
+        aria-label="閉じる"
+      >
+        ×
+      </button>
+
+      <p class="calendar-modal-label">SCHEDULE</p>
+      <h2 id="calendar-modal-title">出演情報</h2>
+
+      <div id="calendar-modal-events" class="event-list"></div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <p class="footer-title">KOTAKE SEIGIKAN FAN INFORMATION</p>
