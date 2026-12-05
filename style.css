@@ -1214,3 +1214,16 @@ body.calendar-modal-open {
     font-size: 7px;
   }
 }
+
+
+/* メインビジュアルの装飾がボタン操作を邪魔しないようにする */
+.hero-decoration {
+  pointer-events: none;
+}
+
+/* メインビジュアル内のリンクをクリック可能にする */
+.hero-inner a {
+  position: relative;
+  z-index: 5;
+  cursor: pointer;
+}
